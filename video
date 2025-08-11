@@ -1,0 +1,10 @@
+<html>
+  <head><title>judul halaman</title></head>
+  <body>
+    <video src="berkah.mp4"
+    <video width="400" height="340" controls>
+      <source src="video.mp4" type="video/mp4">
+      <link rel="stylesheet" href="style.css"type="text/css" media="all"/>
+    </video>
+</body>
+</html>
